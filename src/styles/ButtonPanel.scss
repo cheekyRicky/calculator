@@ -1,0 +1,90 @@
+@import "./Variables";
+
+.button-panel {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4, minmax(60px, 1fr));
+    grid-template-rows: repeat(5, mixmax(60px, 1fr));
+    grid-template-areas: 
+                "clear divide multiply subtract"
+                "seven eight nine add"
+                "four five six equals"
+                "one two three equals"
+                "zero zero decimal equals";
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.calc-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    cursor: pointer;
+    border-radius: 50%;
+    width: 100%;
+    border: none;    
+    user-select: none;
+    background-color: $btn-bg-color;
+    color: $btn-text-color;
+    transition: transform 0.1s ease-in-out;
+
+    &:hover {
+        color: aliceblue;
+        background-color: #817b7b9d;
+    }
+
+    &:active {
+        color: $calc-container-color;
+        font-size: 1.3rem;
+        transform: scale(0.95);
+    }
+}
+
+#equals {
+    aspect-ratio: auto;
+    justify-self: start;
+    border-radius: 25px;
+    background-color: $equals-bg-color;
+    color: $equals-text-color;
+
+    &:hover {
+        border: 1px solid $btn-text-color;
+        color: $result-bg-color;
+    }
+}
+
+#zero {
+    grid-column: span 2;
+    aspect-ratio: auto;
+    border-radius: 25px;
+}
+
+#clear {
+    background-color: $clear-btn-bg-color;
+    color: $clear-btn-text-color;
+
+    &:hover {
+        color: aliceblue;
+    }
+
+    &:active {
+        font-size: 1.2rem;
+        background-color: $text-color;
+    }
+}
+
+#divide, #multiply, #subtract, #add {
+    background-color: $operator-bg-color;
+    color: $operator-text-color;
+
+    &:hover {
+        color: aliceblue;
+    }
+
+    &:active {
+        background-color: $result-color;
+    }
+}

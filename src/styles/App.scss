@@ -1,0 +1,29 @@
+@import "./ButtonPanel.scss";
+@import "./Variables";
+@import "./Display.scss";
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+#app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: $grad-light;
+    padding: 20px;
+}
+
+.container {
+    width: 360px;
+    max-width: 95%;
+    background-color: $calc-container-color;
+    padding: 20px;
+    border-radius: 15%;
+    box-shadow: 0 7px 10px #214b7b;
+    color: $text-color;
+}

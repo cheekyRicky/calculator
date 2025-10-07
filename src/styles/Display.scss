@@ -1,0 +1,43 @@
+@import "./Variables";
+
+.display-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 15px;
+}
+
+.formula-container {
+    width: 100%;
+    min-height: 44px;
+    padding: 20px;
+    border-radius: 50% 50% 0 0;
+    font-size: 0.9rem;
+    display: block;
+    text-align: right;
+    justify-content: flex-end;
+    overflow: hidden;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    background-color: $formula-bg-color;
+    color: $formula-color;
+}
+
+#display {
+    width: 100%;
+    font-size: 1.2rem;
+    min-height: 54px;
+    padding: 20px;
+    padding-top: 5px;
+    border-radius: 0 0 15% 15%;
+    background-color: $formula-bg-color;
+    color: $result-color;
+    display: block;
+    text-align: right;
+    overflow: hidden;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
